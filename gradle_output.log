@@ -1,0 +1,59 @@
+Starting a Gradle Daemon, 1 stopped Daemon could not be reused, use --status for details
+
+> Task :compileJava
+/home/crio-user/workspace/singh-abhireet1-ME_BUILDOUT_STAYEASE/src/main/java/com/takehome/stayease/config/SecurityConfig.java:33: warning: [removal] csrf() in HttpSecurity has been deprecated and marked for removal
+            .csrf().disable()
+            ^
+1 warning
+
+> Task :processResources
+> Task :classes
+> Task :resolveMainClassName
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.3)
+
+2025-10-25T23:59:57.611+05:30  INFO 2617 --- [stayease] [  restartedMain] c.takehome.stayease.StayeaseApplication  : Starting StayeaseApplication using Java 17.0.7 with PID 2617 (/tmp/gradle_builds/stayease/stayease/classes/java/main started by crio-user in /home/crio-user/workspace/singh-abhireet1-ME_BUILDOUT_STAYEASE)
+2025-10-25T23:59:57.616+05:30  INFO 2617 --- [stayease] [  restartedMain] c.takehome.stayease.StayeaseApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-10-25T23:59:57.683+05:30  INFO 2617 --- [stayease] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-25T23:59:57.696+05:30  INFO 2617 --- [stayease] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-25T23:59:58.835+05:30  INFO 2617 --- [stayease] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-25T23:59:58.942+05:30  INFO 2617 --- [stayease] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 74 ms. Found 3 JPA repository interfaces.
+2025-10-25T23:59:59.785+05:30  INFO 2617 --- [stayease] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-25T23:59:59.801+05:30  INFO 2617 --- [stayease] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-25T23:59:59.802+05:30  INFO 2617 --- [stayease] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2025-10-25T23:59:59.856+05:30  INFO 2617 --- [stayease] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-25T23:59:59.858+05:30  INFO 2617 --- [stayease] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2160 ms
+2025-10-26T00:00:00.051+05:30  INFO 2617 --- [stayease] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-26T00:00:00.121+05:30  INFO 2617 --- [stayease] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-10-26T00:00:00.156+05:30  INFO 2617 --- [stayease] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-26T00:00:00.473+05:30  INFO 2617 --- [stayease] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-26T00:00:00.515+05:30  INFO 2617 --- [stayease] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-26T00:00:00.892+05:30  INFO 2617 --- [stayease] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6883394c
+2025-10-26T00:00:00.895+05:30  INFO 2617 --- [stayease] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-26T00:00:00.952+05:30  WARN 2617 --- [stayease] [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.7.42 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-10-26T00:00:02.299+05:30  INFO 2617 --- [stayease] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-26T00:00:02.466+05:30  INFO 2617 --- [stayease] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-26T00:00:03.699+05:30  WARN 2617 --- [stayease] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-26T00:00:03.780+05:30  INFO 2617 --- [stayease] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userService
+2025-10-26T00:00:04.698+05:30  INFO 2617 --- [stayease] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-26T00:00:04.767+05:30  INFO 2617 --- [stayease] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-26T00:00:04.785+05:30  INFO 2617 --- [stayease] [  restartedMain] c.takehome.stayease.StayeaseApplication  : Started StayeaseApplication in 7.736 seconds (process running for 8.377)
+2025-10-26T00:00:05.407+05:30  INFO 2617 --- [stayease] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-26T00:00:05.407+05:30  INFO 2617 --- [stayease] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-26T00:00:05.410+05:30  INFO 2617 --- [stayease] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-10-26T00:00:06.375+05:30  WARN 2617 --- [stayease] [nio-8081-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.takehome.stayease.dto.AuthResponseDto com.takehome.stayease.controller.UserController.register(com.takehome.stayease.dto.UserRegisterRequestDto) with 4 errors: [Field error in object 'userRegisterRequestDto' on field 'password': rejected value [weak]; codes [Pattern.userRegisterRequestDto.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userRegisterRequestDto.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@4f107617,.*[A-Z].*]; default message [Must contain uppercase]] [Field error in object 'userRegisterRequestDto' on field 'password': rejected value [weak]; codes [Pattern.userRegisterRequestDto.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userRegisterRequestDto.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@4f107617,.*[!@#$%^&*()].*]; default message [Must contain special character]] [Field error in object 'userRegisterRequestDto' on field 'password': rejected value [weak]; codes [Size.userRegisterRequestDto.password,Size.password,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userRegisterRequestDto.password,password]; arguments []; default message [password],2147483647,8]; default message [Password must be at least 8 characters]] [Field error in object 'userRegisterRequestDto' on field 'password': rejected value [weak]; codes [Pattern.userRegisterRequestDto.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userRegisterRequestDto.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@4f107617,.*\d.*]; default message [Must contain number]] ]
+2025-10-26T00:00:06.419+05:30  WARN 2617 --- [stayease] [nio-8081-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.takehome.stayease.dto.AuthResponseDto com.takehome.stayease.controller.UserController.register(com.takehome.stayease.dto.UserRegisterRequestDto): [Field error in object 'userRegisterRequestDto' on field 'email': rejected value [invalid-email]; codes [Email.userRegisterRequestDto.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userRegisterRequestDto.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@3798873b,.*]; default message [must be a well-formed email address]] ]
+2025-10-26T00:00:06.721+05:30  WARN 2617 --- [stayease] [nio-8081-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.server.ResponseStatusException: 404 NOT_FOUND "Invalid credentials"]
+2025-10-26T00:00:06.959+05:30  WARN 2617 --- [stayease] [nio-8081-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.server.ResponseStatusException: 401 UNAUTHORIZED "Only admin can create hotel"]
+2025-10-26T00:00:07.095+05:30  WARN 2617 --- [stayease] [io-8081-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.server.ResponseStatusException: 401 UNAUTHORIZED "Only admin can delete hotel"]
+2025-10-26T00:00:07.221+05:30  WARN 2617 --- [stayease] [nio-8081-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.server.ResponseStatusException: 404 NOT_FOUND "No rooms available"]
+2025-10-26T00:00:07.323+05:30  WARN 2617 --- [stayease] [nio-8081-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.server.ResponseStatusException: 401 UNAUTHORIZED "Customers cannot cancel bookings"]
